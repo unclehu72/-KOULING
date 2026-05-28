@@ -1,0 +1,8 @@
+{
+  "name": "口令",
+  "description": "安全、匿名的端到端加密在线社交空间。支持口令进入、阅后即焚、防伪装代入、图片隐写及自毁密码等核心隐私功能，实现手机电脑多端同步与低延迟轻量级响应。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
